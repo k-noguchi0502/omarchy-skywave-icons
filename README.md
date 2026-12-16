@@ -1,5 +1,7 @@
 # Skywave Icons
 
+日本語 · [English](README.en.md)
+
 [Omarchy](https://omarchy.org/) 用のアイコンパックです。208個の SVG テンプレートを収録し、テーマの変更に合わせてアイコンの配色が変わります。
 
 [Skywave Light](https://github.com/k-noguchi0502/omarchy-skywave-light-theme) · [Skywave Dark](https://github.com/k-noguchi0502/omarchy-skywave-dark-theme)
