@@ -1,37 +1,39 @@
 # Skywave Icons
 
-日本語 · [English](README.en.md)
+English · [日本語](README.ja.md)
 
-[Omarchy](https://omarchy.org/) 用のアイコンパックです。208個の SVG テンプレートを収録し、テーマの変更に合わせてアイコンの配色が変わります。
+Skywave Icons is an icon pack for [Omarchy](https://omarchy.org/). Its 208 SVG templates adapt to the colors of your active theme.
 
 [Skywave Light](https://github.com/k-noguchi0502/omarchy-skywave-light-theme) · [Skywave Dark](https://github.com/k-noguchi0502/omarchy-skywave-dark-theme)
 
-![Skywave Light でのアイコン一覧](icons.png)
+![Skywave Icons with the Skywave Light theme](icons.png)
 
-## インストール
+## Installation
 
-Omarchy 4.6.1 向けです。ライト版・ダーク版で共通のパックを使います。アイコンだけをインストールすることもできます。
+Designed for Omarchy 4.6.1. The same pack works with both Skywave Light and Skywave Dark. You can also use it without either theme.
 
 ```sh
 omarchy icons install https://github.com/k-noguchi0502/omarchy-skywave-icons.git
 ```
 
-`~/.config/omarchy/icons/skywave` に手動で配置したファイルがある場合は、上書きせずに既存のパックを選択してください。
+If you already installed the pack manually in `~/.config/omarchy/icons/skywave`, select it instead of reinstalling it.
 
-| 操作 | コマンド |
+| Action | Command |
 | --- | --- |
-| Skywave を選択 | `omarchy icons set skywave` |
-| 現在のパックを確認 | `omarchy icons current` |
-| アプリ本来のアイコンに戻す | `omarchy icons set Original` |
+| Select Skywave | `omarchy icons set skywave` |
+| Check the active icon pack | `omarchy icons current` |
+| Restore the original app icons | `omarchy icons set Original` |
 
-画像を絶対パスで指定しているアプリなど、一部のアイコンは置き換わりません。
+Some apps keep their own icons, including those that specify an absolute path to an image.
 
-## テンプレートについて
+## Templates
 
-`*.svg.tpl` が配布用のテンプレートです。通常のインストールに Python やビルド作業は不要です。
+The `*.svg.tpl` files are ready to use. You don't need Python or a build step to install the pack.
 
-[`build.py`](build.py) は開発用です。Omarchy 標準の Papercraft と `~/.config/omarchy/icons/papercraft` の追加素材を読み、配色と形を調整します。実行したディレクトリの同名ファイルを上書きするので、再生成するときは空の作業ディレクトリを使ってください。入力素材によって生成されるアイコンの数は変わります。
+For development, [`build.py`](build.py) adjusts the colors and shapes of Omarchy's built-in Papercraft icons and any additional templates in `~/.config/omarchy/icons/papercraft`. Run it from an empty working directory because it overwrites files with matching names in the current directory. The number of icons it generates depends on the source templates.
 
-## クレジット
+## Credits
 
-[Omarchy](https://github.com/omacom/omarchy) の Papercraft をもとに、青と水色を使ったフラットなデザインに調整しました。各アプリの名称・ロゴはそれぞれの権利者に帰属します。[Omarchy 由来の素材に関するライセンス](LICENSE-Omarchy)
+Skywave Icons adapts [Omarchy](https://github.com/omacom/omarchy)'s Papercraft icons into a flat design in shades of blue. App names and logos belong to their respective owners.
+
+[License for assets derived from Omarchy](LICENSE-Omarchy)
